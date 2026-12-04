@@ -1,7 +1,7 @@
 {
-  "notes": "デスクトップの配置の見張りを改善しました。自動で戻すをオンにしたときや、バーをしまっている間に、アイコンを勝手に動かさないようにしました",
+  "notes": "リンクが切れたタイルを、フォルダでも選び直せるようにしました（右クリック →「フォルダを選び直す」）",
   "revoked": [],
-  "sha256": "d9a34a67e958c07e0143aeb32591c2fd0cdbf3f80a8b21598285f5181c623215",
-  "version": "1.7.68",
-  "url": "https://github.com/FutureX-jp/shortcut-bar/releases/download/v1.7.68/ShortcutBar.exe"
+  "sha256": "4c163df04e980252005d6129e5bf1c1b6db0dddf39cd97e8736772987fa4d0e4",
+  "version": "1.7.69",
+  "url": "https://github.com/FutureX-jp/shortcut-bar/releases/download/v1.7.69/ShortcutBar.exe"
 }
