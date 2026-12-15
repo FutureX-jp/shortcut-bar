@@ -1,7 +1,7 @@
 {
-  "notes": "リンクが切れたタイルを、フォルダでも選び直せるようにしました（右クリック →「フォルダを選び直す」）",
+  "notes": "地図の取得時に、一部のウイルス対策ソフトが誤って動作を止めることがある問題を修正しました",
   "revoked": [],
-  "sha256": "4c163df04e980252005d6129e5bf1c1b6db0dddf39cd97e8736772987fa4d0e4",
-  "version": "1.7.69",
-  "url": "https://github.com/FutureX-jp/shortcut-bar/releases/download/v1.7.69/ShortcutBar.exe"
+  "sha256": "31ffb90b41de075ee9549661b28606356c1cd15fd5247dd1f3928904a5f7fb62",
+  "version": "1.7.70",
+  "url": "https://github.com/FutureX-jp/shortcut-bar/releases/download/v1.7.70/ShortcutBar.exe"
 }
